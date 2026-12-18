@@ -1,0 +1,8 @@
+{
+	"AINN":	{
+		"Enable": 1,
+		"AIModuleMode": "ContinuousRunMode",
+		"InputFrameType":	["Color", "TransformedDepth"],
+		"PoweronCapture":	true
+	}
+}

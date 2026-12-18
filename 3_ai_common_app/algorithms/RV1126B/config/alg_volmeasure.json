@@ -1,0 +1,30 @@
+{
+	"ALG" : 
+	{
+		"modelType":0,
+		"dataType":0,
+		"sortType":1,
+		"objectZMethod":0,
+		"filterThreshold" : 20,
+		"cameraHeight" : 2000,
+		"sizeFactor" : 0.9,
+		"objectSize":[800,600,300],
+		"roi3D_LWH" : 
+		[
+			1300.0,
+			1200.0,
+			1300.0
+		],
+		"roi3D_TopPixel" : 
+		[
+			230, 182,
+			420, 182,
+			420, 310,
+			230, 310
+		]
+	},
+	"Model" : 
+	{
+		"WeightFileName" : "box.rknn"
+	}
+}
